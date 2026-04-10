@@ -1,8 +1,7 @@
 title: Open Research Lab
 description: Independent research at the intersection of economics, corporate transparency, and cybersecurity
-author: # Your name here
-url: "" # e.g. https://yourusername.github.io
-baseurl: "" # e.g. /repo-name if not using user site
+author: Andrew O'Shei
+url: "https://AOShei.github.io"
 
 # Build
 markdown: kramdown
