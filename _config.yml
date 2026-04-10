@@ -1,0 +1,22 @@
+title: Open Research Lab
+description: Independent research at the intersection of economics, corporate transparency, and cybersecurity
+author: # Your name here
+url: "" # e.g. https://yourusername.github.io
+baseurl: "" # e.g. /repo-name if not using user site
+
+# Build
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:title/
+
+# Theme
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+# Exclude
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
